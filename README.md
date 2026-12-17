@@ -83,4 +83,8 @@ Each task in the two guides follows the same order, so a reader can scan it:
 | [`user-guide.md`](user-guide.md) | Add a README; invite a reviewer | you finished the quick start and want the next steps |
 | [`practice/README.md`](practice/README.md) | Register and log in to GitHub | you do not have a GitHub account yet |
 
+## 4. Saved revision
+
+The project keeps its history in commits. The saved revision for Session 6 is the commit **"Revise quick-start after testing against GitHub: correct the README toggle wording and add troubleshooting"**. After walking through the draft in the live product, the wording for the *Add README* option in [`quick-start.md`](quick-start.md) was corrected (the current interface shows a toggle, not a checkbox, and the task needs it left off so the repository starts empty), and an *If something goes wrong* table was added. Open the repository's commit history to see the diff and its visible change.
+
 Reference: GitHub Docs, "Creating a new repository" (https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository) and "Quickstart for repositories" (https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories). I put account requirements before the steps in my guide.
