@@ -82,6 +82,9 @@ Each task in the two guides follows the same order, so a reader can scan it:
 | [`quick-start.md`](quick-start.md) | Create a private repository | you are new and want the one core task |
 | [`user-guide.md`](user-guide.md) | Add a README; invite a reviewer | you finished the quick start and want the next steps |
 | [`practice/README.md`](practice/README.md) | Register and log in to GitHub | you do not have a GitHub account yet |
+| [`faq.md`](faq.md) | 2–3 short answers about starting, account limits, and task results | you have a question the guides do not answer directly |
+
+The [FAQ](faq.md) collects short, verified answers; the complete numbered steps stay in the guides.
 
 ## 4. Saved revision
 
