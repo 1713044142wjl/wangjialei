@@ -27,3 +27,7 @@ This guide describes how to register for and log into a GitHub account.
 
 ## Official reference
 - GitHub Docs, "Creating an account on GitHub": https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github
+
+## Earlier coursework in this folder
+
+[`style-edit/`](style-edit/style-guide.md) holds the Session 3 documentation-edit package: `style-guide.md`, `before.md`, `after.md`, and `review.md`. Those files belong to an earlier homework submission and are kept separate from the guides above.
