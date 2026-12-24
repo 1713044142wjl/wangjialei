@@ -59,6 +59,8 @@ I chose GitHub on the web because the target reader has to use GitHub anyway, an
 | [`faq.md`](faq.md) | 2–3 verified short answers; opened from the README | Session 7 homework |
 | [`AGENTS.md`](AGENTS.md) | Short instructions for constrained AI editing | Session 8 homework |
 | [`review-report.md`](review-report.md) | Evidence, decisions, checks, and limits for one AI review | Session 8 homework |
+| [`final-submission.md`](final-submission.md) | Final package checklist, checks, limits, and Session 9 notes | Final submission before Session 9 |
+| [`practice/style-edit/`](practice/style-edit/style-guide.md) | The Session 3 documentation-edit package: six rules, `before.md`, `after.md`, `review.md` | Earlier graded coursework |
 
 ### How every task guide is built
 
@@ -89,8 +91,10 @@ Each task in the two guides follows the same order, so a reader can scan it:
 
 The [FAQ](faq.md) collects short, verified answers; the complete numbered steps stay in the guides.
 
+Earlier graded coursework is kept in [`practice/style-edit/`](practice/style-edit/style-guide.md); the final package checklist and Session 9 notes are in [`final-submission.md`](final-submission.md).
+
 ## 4. Saved revision
 
-The project keeps its history in commits. The saved revision for Session 6 is the commit **"Revise quick-start after testing against GitHub: correct the README toggle wording and add troubleshooting"**. After walking through the draft in the live product, the wording for the *Add README* option in [`quick-start.md`](quick-start.md) was corrected (the current interface shows a toggle, not a checkbox, and the task needs it left off so the repository starts empty), and an *If something goes wrong* table was added. Open the repository's commit history to see the diff and its visible change. The Session 7 FAQ was added through one reviewed pull request (`add-faq` → `main`); its revision after review and the Session 8 final checks are recorded in [`review-report.md`](review-report.md).
+The project keeps its history in commits. The saved revision for Session 6 is the commit **"Revise quick-start after testing against GitHub: correct the README toggle wording and add troubleshooting"**. After walking through the draft in the live product, the wording for the *Add README* option in [`quick-start.md`](quick-start.md) was corrected (the current interface shows a toggle, not a checkbox, and the task needs it left off so the repository starts empty), and an *If something goes wrong* table was added. Open the repository's commit history to see the diff and its visible change. The Session 7 FAQ was added through one reviewed pull request (`add-faq` → `main`); its revision after review and the Session 8 final checks are recorded in [`review-report.md`](review-report.md). Before Session 9 the final package was checked against the course checklist; [`final-submission.md`](final-submission.md) records the files, the retained Session 7 PR, the checks that passed, and the limits that were not tested.
 
 Reference: GitHub Docs, "Creating a new repository" (https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository) and "Quickstart for repositories" (https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories). I put account requirements before the steps in my guide.
