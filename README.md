@@ -56,6 +56,9 @@ I chose GitHub on the web because the target reader has to use GitHub anyway, an
 | [`user-guide.md`](user-guide.md) | Two related tasks beyond the quick start: add a README, invite a reviewer | Session 6 homework |
 | [`assets/`](assets/README.md) | Annotated drawings used by the guides, with an index in `assets/README.md` | Session 6 homework |
 | [`practice/README.md`](practice/README.md) | The earlier GitHub tutorial: register and log in to a GitHub account | Earlier practice, kept under `practice/` |
+| [`faq.md`](faq.md) | 2–3 verified short answers; opened from the README | Session 7 homework |
+| [`AGENTS.md`](AGENTS.md) | Short instructions for constrained AI editing | Session 8 homework |
+| [`review-report.md`](review-report.md) | Evidence, decisions, checks, and limits for one AI review | Session 8 homework |
 
 ### How every task guide is built
 
@@ -88,6 +91,6 @@ The [FAQ](faq.md) collects short, verified answers; the complete numbered steps 
 
 ## 4. Saved revision
 
-The project keeps its history in commits. The saved revision for Session 6 is the commit **"Revise quick-start after testing against GitHub: correct the README toggle wording and add troubleshooting"**. After walking through the draft in the live product, the wording for the *Add README* option in [`quick-start.md`](quick-start.md) was corrected (the current interface shows a toggle, not a checkbox, and the task needs it left off so the repository starts empty), and an *If something goes wrong* table was added. Open the repository's commit history to see the diff and its visible change.
+The project keeps its history in commits. The saved revision for Session 6 is the commit **"Revise quick-start after testing against GitHub: correct the README toggle wording and add troubleshooting"**. After walking through the draft in the live product, the wording for the *Add README* option in [`quick-start.md`](quick-start.md) was corrected (the current interface shows a toggle, not a checkbox, and the task needs it left off so the repository starts empty), and an *If something goes wrong* table was added. Open the repository's commit history to see the diff and its visible change. The Session 7 FAQ was added through one reviewed pull request (`add-faq` → `main`); its revision after review and the Session 8 final checks are recorded in [`review-report.md`](review-report.md).
 
 Reference: GitHub Docs, "Creating a new repository" (https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository) and "Quickstart for repositories" (https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories). I put account requirements before the steps in my guide.
