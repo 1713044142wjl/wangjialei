@@ -26,7 +26,7 @@
 
 **Response:** added the **Scope note** to `after.md`, explaining that this Chapter 2 practice guide turns **Add README** on, while [`quick-start.md`](../../quick-start.md) deliberately leaves it off for a different task. No product fact or UI label was changed.
 
-*Honest note:* no classmate account was available in this environment, so the comment above is a second-reader check recorded by the author. For a real peer review, ask a classmate to write their own "At step __, I need to know __" comment on the repository or PR; the same response applies. The Session 7 PR keeps its own review comment and reply at <https://github.com/1713044142wjl/wangjialei/pull/1>.
+*Honest note:* this Session 3 package was written before a classmate's account was available, so the comment above is a second-reader check recorded by the author, not a classmate's own comment. The real peer feedback for this project is on the Session 7 PR (<https://github.com/1713044142wjl/wangjialei/pull/1>): `jbzy2phgvp-bot` left a specific comment and the author replied, accepted it, and revised `faq.md`; see [`review-report.md`](../../review-report.md).
 
 ## One result check
 
@@ -37,7 +37,7 @@ Starting from the revised guide, a reader should see the **Private** badge and t
 - AI assistance: WorkBuddy (Tencent Hunyuan Hy) drafted the style rules, the revision, and this record; the author accepted each change after checking it against the six rules and the sources above. No full chat transcript is included.
 - Product facts, exact UI labels, links, and file paths were preserved or verified; no new product behaviour was invented.
 - Verification performed: word count of the selected passage (205), link/anchor check on all four files, HTTP check of the external docs links, and a rule-by-rule comparison of `before.md` with `after.md`.
-- Limits: no live browser task test, no classmate account, no automated Markdown lint. These are recorded as limits, not as passing checks.
+- Limits: no live browser task test with a second account, no automated Markdown lint, and the peer comment in this package is a second-reader self-check (the real classmate comment is on PR #1). These are recorded as limits, not as passing checks.
 
 ## Submission files
 
