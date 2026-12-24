@@ -24,7 +24,7 @@ No. A private repository is only accessible to you and the people you explicitly
 
 ## What should I see after creating the repository and after adding the README?
 
-Two different results, one for each task. Right after **Create repository** with the **Add README** toggle off, the repository home page shows the **Private** badge and the **Quick setup** panel with the **creating a new file** link — the repository is empty. After `README.md` is committed, **Quick setup** disappears and the rendered README (large heading and bordered table) appears below the file list.
+Two different results, one for each task. Right after **Create repository** with the **Add README** toggle off, the repository home page shows the **Private** badge and the **Quick setup** panel with the **creating a new file** link — the repository is empty. After `README.md` is committed, **Quick setup** disappears and the content you wrote is rendered below the file list; its layout depends on your file (for example, a large heading and a bordered table).
 
 **Action:** Compare your screen with [`assets/03-repo-created.png`](assets/03-repo-created.png) and with the *Result* sections of `quick-start.md` and `user-guide.md`.
 
